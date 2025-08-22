@@ -1,0 +1,375 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+@font-face {
+	font-family: facebookfont;
+	src: url(fonts/Klavika-Bold.ttf);
+}
+
+@font-face {
+	font-family: twitterfont;
+	src: url(fonts/Arista-2.0.ttf);
+}
+
+@font-face {
+	font-family: instagramfont;
+	src: url(fonts/Billabong.ttf);
+}
+
+@font-face {
+	font-family: linkedinfont;
+	src: url(fonts/Avenir-Black.ttf);
+}
+
+.facebook a {
+	font-family: facebookfont;
+	font-size: 64px;
+	letter-spacing: 1px;
+	text-decoration: none;
+	color: #FFFFFF;
+	background-color: #3B5998;
+	padding: 0.25em;
+}
+
+.twitter a {
+	font-family: twitterfont;
+	font-size: 64px;
+	letter-spacing: 1px;
+	text-decoration: none;
+	color: #FFFFFF;
+	background-color: #1DA1F2;
+	padding: 0.25em;
+	margin-top: 0.25em;
+}
+
+.instagram a {
+	font-family: instagramfont;
+	font-size: 64px;
+	letter-spacing: 1px;
+	text-decoration: none;
+	color: #2E628A;
+	padding: 0.25em;
+	margin-top: 0.25em;
+}
+
+.linked a {
+	float:left;
+	font-family: linkedinfont;
+	font-size: 64px;
+	letter-spacing: 1px;
+	text-decoration: none;
+	color: black;
+	padding: 0.25em;
+	margin-top: 0.25em;
+}
+
+.in a {
+	float:left;
+	font-family: linkedinfont;
+	font-size: 64px;
+	letter-spacing: 1px;
+	text-decoration: none;
+	color: white;
+	padding: 0.25em;
+	margin-top: 0.25em;
+	background-color: #0077B5;
+}
+
+.snapchat {
+	float: right;
+	position: relative;
+	padding-right: 277px;
+	margin-top: 1em;
+}
+
+/* Style the list */
+ul.breadcrumb {
+  padding-bottom: 0.5em;
+  padding-top: 0.5em;
+  list-style: none;
+  float: left;
+  font-family: Segoe UI;
+  padding-left: 277px;
+}
+
+/* Display list items side by side */
+ul.breadcrumb li {
+  display: inline;
+  float: left;
+}
+
+/* Add a slash symbol (/) before/behind each list item */
+ul.breadcrumb li+li:before {
+  padding: 8px;
+  color: black;
+  content: "→";
+}
+
+/* Add a color to all links inside the list */
+ul.breadcrumb li a {
+  color: #0275d8;
+  text-decoration: none;
+  padding: 0;
+}
+
+/* Add a color on mouse-over */
+ul.breadcrumb li a:hover {
+  color: #01447e;
+  text-decoration: underline;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+li {
+	float: right;
+}
+
+li a, .dropbtn {
+  display: inline-block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: #7ec0ee;
+}
+
+li.dropdown {
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {background-color: #7ec0ee;}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+body {
+	background-color: #CCFFFF;
+}
+
+header {
+	font-family: Times New Roman;
+	background-color: #ADD8E6;
+	padding-left: 277px;
+	padding-right: 277px;
+	padding-top: 1em;
+	text-shadow: 2px 2px 4px #808080;
+}
+
+nav {
+	font-family: Segoe UI;
+	position: relative;
+	margin-top: -45px;
+	padding-bottom: 2em;
+}
+
+section {
+	flex: 1 0 auto;
+}
+
+section h1 {
+	font-family: Times New Roman;
+	padding-left: 277px;
+	padding-right: 277px;
+	text-shadow: 2px 2px 4px #808080;
+	clear: both;
+}
+
+section p {
+	font-family: Segoe UI;
+	padding-left: 277px;
+	padding-right: 277px;
+}
+
+.link a {
+	color: #0275d8;
+}
+
+.link a:hover {
+	color: #01447e;
+	background-color: #7ec0ee;
+}
+	
+footer {
+	background-color: #000000;
+	font-family: Segoe UI;
+	color: #FFFFFF;
+	position: fixed;
+	text-align: center;
+	bottom: 0px;
+	padding-bottom: 0.2em;
+	width: 100%;
+}
+
+.hoverbox {
+	cursor: default;
+	list-style: none;
+	margin-left: 277px;
+	margin-right: 277px;
+}
+.hoverbox a {
+	cursor: pointer;
+}
+.hoverbox a .preview {
+	display: none;
+}
+.hoverbox a:hover .preview {
+	display: block;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: 1;
+}
+.hoverbox img {
+	color: inherit;
+	vertical-align: top;
+	width: 289px;
+	height: 217px;
+}
+.hoverbox li {
+	color: inherit;
+	display: inline;
+	float: left;
+	position: relative;
+}
+.hoverbox .preview {
+	width: 321px;
+	height: 245px;
+}
+
+article {
+	padding-left: 7em;
+}
+
+article h2 {
+	clear: both;
+	padding-left: 277px;
+	padding-top: 1em;
+}
+
+.italic {
+	font-style: italic;
+}
+
+.oldposts {
+	padding-left: 277px;
+	float: left;
+}
+
+.oldposts a {
+	color: #0275d8;
+}
+
+.oldposts a:hover {
+	color: #01447e;
+	background-color: #7ec0ee;
+}
+
+.newposts {
+	float: right;
+	padding-right: 277px;
+}
+
+.newposts a {
+	color: #0275d8;
+}
+
+.newposts a:hover {
+	color: #01447e;
+	background-color: #7ec0ee;
+}
+
+form, input, select, textarea {
+	margin: 0; padding: 0; color: #000000;
+}
+form {	/* the area and style of the form "box" */
+	margin: 0 auto;
+	padding: 10px;
+	width: 960px;
+	position: relative;
+	float: left;
+	margin-left: 277px;
+}
+form h1 {	/* the style for the header inside the form */
+	padding: 5px 0 5px 0px;
+}
+form label {	/* the style for the labels */
+	width: 100%;
+	display: block;
+	padding: 10px 0 10px 0;
+}
+form label p {	/* the style for the labels */
+	display: block;
+	color: black;
+	float: left;
+	width: 100px;
+	text-align: left;
+	padding: 5px 20px 0 0;
+}
+
+form .input_text, .message {
+	border-bottom: 1px double #171717;
+	border-top: 1px double #171717;
+	border-left: 1px double #333333;
+	border-right: 1px double #333333;
+}
+form .input_text { /*the style for the input text */
+	padding: 10px 10px;
+	width: 818px;
+}
+form .message { /*the style for the messages */
+	padding: 10px 10px;
+	width: 818px;
+	height: 200px;
+	overflow: hidden;
+}
+form .button {	/* the style for the buttons */
+	background: #000000;
+	border: 0px;
+	position: relative;
+	top: 10px;
+	left: 382px;
+	width: 150px;
+	height: 50px;
+	color: #FFFFFF;
+	border-radius: 5px;
+	cursor: pointer;
+	float: right;
+	margin-right: 383px;
+	font-size: 16px;
+}
+
+.headerimage {
+	margin-left: 277px;
+}
+
+.formrequired {
+	margin-left: -277px;
+}

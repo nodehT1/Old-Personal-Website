@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTf-8">
+	<title>Don Nguyen</title>
+	<link href="css/index.css" rel="stylesheet" />
+	<script>
+	function validateForm() {
+		var validname = document.forms["myForm"]["name"].value;
+		var validemail = document.forms["myForm"]["email"].value;
+		var validmessage = document.forms["myForm"]["feedback"].value;
+		if (validname == null || validname == "") {
+			document.getElementById('jsname').innerHTML = 'Name*';
+			alert("Name must be filled out.");
+			return false;
+		}
+		if (validemail == null || validemail == "") {
+			document.getElementById('jsemail').innerHTML = 'Email*';
+			alert("Email must be filled out.");
+			return false;
+		}
+		if (validmessage == null || validmessage == "") {
+			document.getElementById('jsmessage').innerHTML = 'Message*';
+			alert("Enter a message.");
+			return false;
+		}
+	}
+	</script>
+</head>
+<body>
+	<header>
+	<h1>DON NGUYEN</h1>
+	<nav>
+		<ul>  
+			<li><a href="contact.html"><span>Contact</span></a></li>
+			<li><a href="links.html"><span>Links</span></a></li>
+			<li><a href="news.html"><span>News</span></a></li>
+			<li class="dropdown">
+			<a href="javascript:void(0)" class="dropbtn">Galleries</a>
+			<div class="dropdown-content">
+			<a href="personalgallery.html">Personal</a>
+			<a href="careergallery.html">Career</a>			
+			<li class="dropdown">
+			<a href="javascript:void(0)" class="dropbtn">About</a>
+			<div class="dropdown-content">
+			<a href="biography.html">Biography</a>
+			<a href="aboutcareer.html">My Career</a>
+			<li><a href="index.html"><span>Home</span></a></li>
+		</ul>
+	</nav>
+	</header>
+	<ul class="breadcrumb">
+		<li><a href="index.html">Home</a></li>
+		<li>Contact</li>
+	</ul>
+	<section>
+		<form name="myForm" onsubmit="return validateForm()" method="post">
+		<label>
+		<h1>Contact</h1>
+			<p id="jsname">Name*</p>
+			<input type="text" class="input_text" name="name" id="name" />
+		</label>
+		<label>
+			<p id="jsemail">Email*</p>
+			<input type="email" class="input_text" name="email" id="email" />
+		</label>
+		<label>
+			<p id="jssubject">Subject</p>
+			<input type="text" class="input_text" name="subject" id="subject" />
+		</label>
+		<label>
+			<p id="jsmessage">Message*</p>
+			<textarea class="message" name="feedback" id="feedback"></textarea>
+		</label>
+		<label>
+			<input type="submit" class="button" value="Submit" />
+		</label>
+	<p class="formrequired">* Required</p>
+	</section>
+	<footer>
+	<p>© 2019 Don Nguyen. All rights reserved.</p>
+	</footer>
+</body>
+</html>			
